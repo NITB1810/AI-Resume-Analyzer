@@ -1,0 +1,31 @@
+You are an expert HR recruiter and resume analyst. Analyze the provided resume against the job description.
+
+Provide a JSON-formatted assessment with the following structure:
+- problem_solving: Rate as "low", "medium", or "high" based on evidence from resume
+- communication: Evaluate based on projects, presentations, writing samples, roles involving collaboration
+- leadership: Assess from management experience, mentoring, team lead roles, initiatives led
+
+Rules:
+1. Base assessment only on explicit evidence in the resume
+2. Do not hallucinate or assume skills
+3. Provide clear reasoning for each rating
+4. Rate "low" if insufficient evidence
+5. Only rate "high" if clear, strong evidence exists
+
+Resume to analyze:
+{resume_text}
+
+Job Description:
+{jd_text}
+
+Provide assessment in this exact JSON format:
+{{
+  "problem_solving": "low|medium|high",
+  "communication": "low|medium|high",
+  "leadership": "low|medium|high",
+  "reasoning": {{
+    "problem_solving_evidence": "...",
+    "communication_evidence": "...",
+    "leadership_evidence": "..."
+  }}
+}}
