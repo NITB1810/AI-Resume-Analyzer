@@ -118,7 +118,7 @@ streamlit run frontend/app.py
 ### `.env` File Settings
 ```env
 # Groq API
-GROQ_API_KEY=
+GROQ_API_KEY=your_groq_api_key_here
 GROQ_MODEL=openai/gpt-oss-120b
 
 # Database
