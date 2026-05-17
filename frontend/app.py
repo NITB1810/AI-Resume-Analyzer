@@ -343,7 +343,7 @@ elif page == "Match Candidates":
 st.markdown("---")
 st.markdown("""
 <div style='text-align: center; color: #666; font-size: 12px;'>
-    <p>AI Resume Analysis Engine v1.0 | Powered by Groq LLM Model & Streamlit</p>
+    <p>AI Resume Analysis Engine  | Powered by Groq LLM Model & Streamlit</p>
     <p>Backend: FastAPI | Frontend: Streamlit | Database: MySQL</p>
 </div>
 """, unsafe_allow_html=True)
